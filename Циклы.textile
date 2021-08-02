@@ -17,20 +17,6 @@ for (int elem : arr)
 {cout << elem;}
 
 
-++switch
-
-switch (n)
-{
-
-case n1:
-
-case n2:
-
-case n3:
-
-default:
-
-}
 
 
 ++ while Цикл, управляемый  условием
