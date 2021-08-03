@@ -1,3 +1,7 @@
-#include <iostrem> 
-#include <cstdlib> для генерации случайного числа
-#include<ctime> для вывода текущего времени
+#include <iostrem 
+
+#include <cstdlib 
+для генерации случайного числа
+
+#include<ctime 
+для вывода текущего времени
