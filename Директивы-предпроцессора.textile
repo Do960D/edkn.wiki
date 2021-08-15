@@ -1,3 +1,5 @@
+подключает файл с набором инструкций
+
 #include <iostrem 
 
 #include <cstdlib 
