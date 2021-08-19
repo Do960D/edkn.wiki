@@ -2,13 +2,13 @@
 
 switch (n){
 case n1:
-break;
+"break":https://github.com/Do960D/edkn/wiki/break-%5C-continue-%5C-goto;
 
 case n2:
-break;
+"break":https://github.com/Do960D/edkn/wiki/break-%5C-continue-%5C-goto;
 
 case n3:
-break;
+"break":https://github.com/Do960D/edkn/wiki/break-%5C-continue-%5C-goto;
 
 default:
 }
