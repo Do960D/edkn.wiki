@@ -1,6 +1,6 @@
  Цикл, управляемый счетчиком.
 
-for (initialization: test: action)
+for (initialization; test; action)
 {statement;}
 
 for (действие до начала цикла;  условие продолжения цикла;   действия в конце каждой итерации цикла) 
