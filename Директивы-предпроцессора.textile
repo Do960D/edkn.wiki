@@ -3,7 +3,7 @@
 #include <iostrem 
 
 #include <cstdlib 
-для генерации случайного числа
+для генерации случайного числа - for rand() and stand()
 
 #include<ctime 
-для вывода текущего времени
+для вывода текущего времени time()
